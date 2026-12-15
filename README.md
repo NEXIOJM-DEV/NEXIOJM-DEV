@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=NEXIOJM-DEV&amp;label=PROFILE+VIEWS&amp;color=7c3aed&amp;style=for-the-badge" alt="Cargas aproximadas del perfil" />
   <!-- NEXIO:COUNTER:END -->
   <!-- NEXIO:WEBSITE:START -->
-  <!-- Configurar NEXIO_WEBSITE en las variables de GitHub Actions. -->
+  <a href="https://nexiojm.netlify.app/"><img src="https://img.shields.io/badge/NEXIO_JM-Website-2563EB?style=for-the-badge" alt="Web corporativa NEXIO JM" /></a>
   <!-- NEXIO:WEBSITE:END -->
 </div>
 
