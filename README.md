@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/jorge-luis-minchan-huaman"><img src="https://img.shields.io/badge/LinkedIn-Contactar-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/NEXIOJM-DEV?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Proyectos-162B49?style=for-the-badge&amp;logo=github" alt="Repositorios" /></a>
   <!-- NEXIO:COUNTER:START -->
-  <img src="https://komarev.com/ghpvc/?username=NEXIOJM-DEV&amp;label=PROFILE+VIEWS&amp;color=2563eb&amp;style=for-the-badge" alt="Cargas aproximadas del perfil" />
+  <img src="https://komarev.com/ghpvc/?username=NEXIOJM-DEV&amp;label=PROFILE+VIEWS&amp;color=7c3aed&amp;style=for-the-badge" alt="Cargas aproximadas del perfil" />
   <!-- NEXIO:COUNTER:END -->
   <!-- NEXIO:WEBSITE:START -->
   <!-- Configurar NEXIO_WEBSITE en las variables de GitHub Actions. -->
