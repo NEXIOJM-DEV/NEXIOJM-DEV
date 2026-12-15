@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/NEXIO_JM-Founder-7C3AED?style=for-the-badge" alt="NEXIO JM" />
   <img src="https://img.shields.io/badge/PERU-Developer-D91023?style=for-the-badge" alt="Perú" />
   <!-- NEXIO:COUNTER:START -->
-  <!-- El contador se habilita en la primera ejecución de GitHub Actions. -->
+  <img src="https://komarev.com/ghpvc/?username=NEXIOJM-DEV&amp;label=PROFILE+VIEWS&amp;color=7c3aed&amp;style=for-the-badge" alt="Cargas aproximadas del perfil" />
   <!-- NEXIO:COUNTER:END -->
   <!-- NEXIO:WEBSITE:START -->
   <!-- Configura NEXIO_WEBSITE en las variables del repositorio. -->
